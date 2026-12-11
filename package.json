@@ -1,0 +1,7 @@
+{
+  "name": "sheet-reader",
+  "private": true,
+  "scripts": {
+    "start": ".venv\\Scripts\\python.exe -m sheet_reader"
+  }
+}
